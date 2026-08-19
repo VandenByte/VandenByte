@@ -1,8 +1,8 @@
 ## Hola, Soy Emiliano Van den Heuvel 👋
 
+📊 Interesado en Ciencia de Datos, 
 🎓 Estudiante de Ingeniería Industrial  
 💻 Especialista en Soporte IT y Tecnología Educativa  
-📊 Interesado en Análisis de Datos, Automatización y Desarrollo de Software
 
 Tengo más de 14 años de experiencia en soporte informático, redes, mantenimiento de equipos y gestión de plataformas tecnológicas. Actualmente estoy ampliando mis conocimientos en **Python, SQL, Power BI y Ciencia de Datos**, desarrollando proyectos personales y educativos orientados a la resolución de problemas reales.
 ## 🚀 Tecnologías y herramientas
