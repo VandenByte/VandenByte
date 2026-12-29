@@ -30,7 +30,7 @@ Tengo más de 14 años de experiencia en soporte informático, redes, mantenimie
 - Integrando tecnología en entornos educativos
 
 ## 📫 Contacto
-- 📧 Email: datavanden@gmail.com
+- 📧 Email: vdh.emiliano@gmail.com
 
 - 💻 LinkedIn: https://www.linkedin.com/in/emiliano-van-den-heuvel/
 
